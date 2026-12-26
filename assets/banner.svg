@@ -1,0 +1,48 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="50%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="22%" cy="30%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="80%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="nameGrad" x1="250" y1="0" x2="950" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="340" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#38BDF8"/>
+      <stop offset="70%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glowCyan)"/>
+  <rect width="1200" height="280" rx="18" fill="url(#glowGold)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
+
+  <text x="600" y="68" text-anchor="middle" fill="#F59E0B" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="5">MCA GRADUATE  •  BCIIT, IPU</text>
+
+  <text x="600" y="138" text-anchor="middle" fill="url(#nameGrad)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="4">VANSHI SAINI</text>
+
+  <rect x="340" y="160" width="520" height="2.5" rx="1.25" fill="url(#accentLine)"/>
+
+  <text x="600" y="198" text-anchor="middle" fill="#CBD5E1" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" letter-spacing="1.5">Full-Stack Developer  |  React  •  Next.js  •  Django  •  Java</text>
+
+  <rect x="382" y="220" width="436" height="32" rx="16" fill="#0F172A" fill-opacity="0.8" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="600" y="241" text-anchor="middle" fill="#7DD3FC" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2">BUILDING SCALABLE APPS  •  DEVOPS  •  SECURITY</text>
+</svg>
