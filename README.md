@@ -7,7 +7,7 @@
 
 <!-- ANIMATED TYPING SUBTITLE -->
 <a href="https://github.com/VANSHISAINI07">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+MCA+Graduate+(BCIIT%2C+IPU);Building+Modern+Web+Apps+with+React+%26+Next.js;Backend+Systems+with+Django%2C+Node.js+%26+Java;Exploring+DevOps+%26+Application+Security" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-Stack+Developer+%7C+MCA+Graduate;Building+Modern+Web+Apps+with+React+%26+Next.js;Backend+Systems+with+Django%2C+Node.js+%26+Java;Exploring+DevOps+%26+Application+Security" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -35,13 +35,13 @@
 
 ```yaml
 name:      Vanshi Saini
-education: MCA Graduate — BCIIT, IPU
+education: MCA Graduate
 role:      Full-Stack Developer
 focus:     [React, Next.js, Node.js, Django, Java, DevOps, Security]
 status:    Open to full-time Software / Full-Stack Developer roles
 ```
 
-- 🎓 **MCA Graduate** from **BCIIT, IPU** passionate about crafting modern, reliable software
+- 🎓 **MCA Graduate** passionate about crafting modern, reliable software
 - 💻 Building full-stack applications across **React / Next.js**, **Node.js**, **Django**, and **Java**
 - 🛠️ Actively exploring **DevOps**, automated **CI/CD workflows**, and **application security**
 - 🤝 Open to collaborations, internships/full-time roles, and impactful engineering projects

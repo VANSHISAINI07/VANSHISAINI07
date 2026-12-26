@@ -35,7 +35,7 @@
   <rect width="1200" height="280" rx="18" fill="url(#glowGold)"/>
   <rect x="0.75" y="0.75" width="1198.5" height="278.5" rx="17.25" stroke="#334155" stroke-opacity="0.65" stroke-width="1.5"/>
 
-  <text x="600" y="68" text-anchor="middle" fill="#F59E0B" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="5">MCA GRADUATE  •  BCIIT, IPU</text>
+  <text x="600" y="68" text-anchor="middle" fill="#F59E0B" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="5">MCA GRADUATE</text>
 
   <text x="600" y="138" text-anchor="middle" fill="url(#nameGrad)" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="4">VANSHI SAINI</text>
 
